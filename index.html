@@ -1,130 +1,414 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fathurrahman Firdaus — Computer Engineering Portfolio</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fathurrahman Firdaus — Computer Engineering &amp; Web Developer</title>
 
-    <meta name="description" content="Portfolio of Fathurrahman Firdaus, Computer Engineering student at Politeknik Elektronika Negeri Surabaya (PENS). Chairman of HMCE 2024-2025, focused on IoT and embedded systems.">
-    <meta name="theme-color" content="#0B7C80">
+    <meta name="description" content="Computer Engineering student at PENS Surabaya. I build web applications and IoT systems — from an Android fruit classifier to a solar plant dashboard running on ESP32.">
+    <meta name="theme-color" content="#000000">
+    <meta name="color-scheme" content="dark">
 
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Fathurrahman Firdaus — Computer Engineering Portfolio">
-    <meta property="og:description" content="Computer Engineering student at PENS, Chairman of HMCE 2024-2025. IoT, embedded systems, and organizational leadership.">
-    <meta property="og:image" content="assets/cover.png">
+    <meta property="og:title" content="Fathurrahman Firdaus — Computer Engineering &amp; Web Developer">
+    <meta property="og:description" content="Web applications and IoT systems, built end to end. Chairman of HMCE PENS 2024-2025.">
+    <meta property="og:url" content="https://fathur8790-thur.github.io/web-pribadi/">
 
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-    <header class="profile-header">
-        <div class="cover-photo">
-            <img src="assets/cover.png" alt="Cover photo" width="1600" height="420"
-                 onerror="this.classList.add('img-missing')">
-        </div>
-        <div class="profile-info">
-            <div class="profile-pic" data-initials="FF">
-                <img src="assets/profile.png" alt="Portrait of Fathurrahman Firdaus" width="150" height="150"
-                     onerror="this.classList.add('img-missing')">
-            </div>
-            <div class="profile-details">
-                <h1>Fathurrahman Firdaus</h1>
-                <p class="role">Computer Engineering Student at EEPIS</p>
-                <div class="location-school">
-                    <img src="assets/logo-pens.png" alt="PENS logo" class="school-logo" width="24" height="24"
-                         onerror="this.classList.add('img-missing')">
-                    <span>Politeknik Elektronika Negeri Surabaya</span>
-                </div>
-            </div>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="#top" aria-label="Fathurrahman Firdaus, back to top">
+                <span class="brand-mark" aria-hidden="true">FF</span>
+                <span>fathur<span class="brand-dot">.</span>dev</span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+                <svg class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                <svg class="icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            </button>
+
+            <nav id="nav-menu" class="nav" aria-label="Main">
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="#projects">Projects</a></li>
+                    <li><a class="nav-link" href="#stack">Stack</a></li>
+                    <li><a class="nav-link" href="#experience">Experience</a></li>
+                    <li><a class="nav-link" href="#certifications">Certifications</a></li>
+                    <li><a class="btn btn--primary nav-cta" href="#contact">Get in touch</a></li>
+                </ul>
+            </nav>
         </div>
     </header>
 
-    <nav aria-label="Main navigation">
-        <ul>
-            <li><a href="#about">About Me</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#certifications">Certifications</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+    <main id="main">
+        <!-- ============ Hero ============ -->
+        <section class="hero" id="top">
+            <div class="wrap hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow" data-enter><span class="status-dot" aria-hidden="true"></span>Computer Engineering · PENS Surabaya</p>
 
-    <main>
-        <section id="about" class="container">
-            <h2>About Me</h2>
-            <p>Hello! I am Fathurrahman Firdaus, a Computer Engineering student at Politeknik Elektronika Negeri Surabaya (PENS). Currently, I serve as the elected chairman of the Computer Engineering Student Association (HMCE) for the 2024-2025 period. I have been actively involved in various organizations, developing my leadership skills, and am passionate about technology, especially IoT and embedded systems.</p>
-        </section>
+                    <h1 class="hero-title" data-enter style="--enter-delay: 60ms">Fathurrahman Firdaus</h1>
 
-        <section id="skills" class="container">
-            <h2>Skills</h2>
-            <div class="skill-list">
-                <div>
-                    <h3>Hard Skills</h3>
-                    <ul>
-                        <li>Graphic Design</li>
-                        <li>Photography</li>
-                        <li>Electrical Engineering</li>
-                        <li>Python Programming</li>
-                        <li>C/C++ Programming</li>
-                        <li>IoT/ESP 32/Arduino IDE</li>
-                    </ul>
+                    <p class="hero-lede" data-enter style="--enter-delay: 120ms">
+                        I build web applications and IoT systems end to end — a solar plant
+                        dashboard streaming ESP32 telemetry, an Android app that reads fruit
+                        from a photo. Currently finishing a Computer Engineering degree and
+                        leading the student association.
+                    </p>
+
+                    <div class="hero-actions" data-enter style="--enter-delay: 180ms">
+                        <a class="btn btn--primary" href="#projects">
+                            See projects
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </a>
+                        <a class="btn btn--ghost" href="mailto:fathurfirdaus32@gmail.com">Get in touch</a>
+                    </div>
+
+                    <dl class="hero-facts" data-enter style="--enter-delay: 240ms">
+                        <div>
+                            <dt class="fact-label">Shipped</dt>
+                            <dd class="fact-value">4 projects</dd>
+                        </div>
+                        <div>
+                            <dt class="fact-label">2024–2025</dt>
+                            <dd class="fact-value">HMCE chairman</dd>
+                        </div>
+                        <div>
+                            <dt class="fact-label">Focus</dt>
+                            <dd class="fact-value">Web · IoT · embedded</dd>
+                        </div>
+                    </dl>
                 </div>
-                <div>
-                    <h3>Soft Skills</h3>
-                    <ul>
-                        <li>Leadership</li>
-                        <li>Teamwork</li>
-                        <li>Public Speaking</li>
-                        <li>Project Management</li>
-                        <li>Adaptability</li>
-                    </ul>
+
+                <div class="hero-visual" data-enter style="--enter-delay: 200ms">
+                    <div class="terminal">
+                        <div class="terminal-bar">
+                            <span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                            <span class="terminal-title">bash — ~/fathur</span>
+                        </div>
+                        <pre class="terminal-body"><code><span class="t-prompt">$</span> whoami
+fathurrahman firdaus
+
+<span class="t-prompt">$</span> cat focus.txt
+web development · IoT · embedded systems
+
+<span class="t-prompt">$</span> ls ~/projects
+fruitsnap  kamus-web-dev  solar-dashboard  faaz-wisata
+
+<span class="t-prompt">$</span> echo $NOW
+open to internships and freelance work<span class="cursor" aria-hidden="true"></span></code></pre>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <section id="experience" class="container">
-            <h2>Experience</h2>
-            <div class="experience-item">
-                <h3>Chairman — HMCE (2024-2025)</h3>
-                <p>As the elected chairman of the Computer Engineering Student Association (HMCE) for the 2024-2025 period, I lead various initiatives aimed at improving student engagement and supporting academic growth within the department.</p>
-            </div>
-            <div class="experience-item">
-                <h3>Steering Committee — Technogear PENS 2024</h3>
-                <p>Represented HMCE as a member of the Steering Committee for Technogear PENS 2024, an event designed for the mass orientation and training of new students at PENS. I was responsible for conceptualizing and planning the event structure and logistics.</p>
-            </div>
-            <div class="experience-item">
-                <h3>Coordinator — Media &amp; Information, GenBI PENS (2024)</h3>
-                <p>Led the Media &amp; Information division of GenBI PENS as part of the scholarship awardee team. I handled communication and publication efforts, including documentation of events and content creation.</p>
-            </div>
-            <div class="experience-item">
-                <h3>Staff — HMCE (2023-2024)</h3>
-                <p>Media &amp; Information Department (Medinfo): Handled internal and external communication, publication, and documentation for the organization.</p>
-            </div>
-            <div class="experience-item">
-                <h3>Committee — LKMM Pra-TD &amp; LKMM TD PENS (2023-2024)</h3>
-                <p>Part of the committee for the leadership training programs LKMM Pra-TD &amp; TD PENS, where I contributed to event management and documentation.</p>
+        <!-- ============ Projects ============ -->
+        <section class="section" id="projects">
+            <div class="wrap">
+                <header class="section-head">
+                    <p class="eyebrow">01 — Projects</p>
+                    <h2 class="section-title">Things I have shipped</h2>
+                    <p class="section-lede">Four working projects: an Android classifier, a web dictionary, a solar plant dashboard, and a travel site.</p>
+                </header>
+
+                <div class="projects-grid">
+                    <article class="card project reveal">
+                        <div class="project-top">
+                            <span class="project-index">01</span>
+                            <span class="project-kind">IoT · Web app</span>
+                        </div>
+                        <h3 class="project-title">Solar Energy Management Dashboard</h3>
+                        <p class="project-desc">Real-time monitoring for a solar power plant. An ESP32 sends telemetry to Firebase, the React dashboard draws it live, and an AI advisor adjusts the safe current threshold. A load-shedding layer cuts non-priority loads before the inverter trips.</p>
+                        <ul class="badges" aria-label="Tech stack">
+                            <li>React 19</li>
+                            <li>TypeScript</li>
+                            <li>Firebase</li>
+                            <li>ESP32</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="link" href="https://collect-data-solar-panel.web.app" target="_blank" rel="noopener noreferrer">Live site
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                            </a>
+                            <a class="link" href="https://github.com/fathur8790-thur/solar-energy-management-dashboard" target="_blank" rel="noopener noreferrer">Code
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="card project reveal">
+                        <div class="project-top">
+                            <span class="project-index">02</span>
+                            <span class="project-kind">Android · ML</span>
+                        </div>
+                        <h3 class="project-title">FruitSnap</h3>
+                        <p class="project-desc">Android app that names the fruit in a photo using a TensorFlow Lite model trained on five classes. It reports the confidence score, flags anything under 60% as unknown, then explains the fruit's benefits and side effects.</p>
+                        <ul class="badges" aria-label="Tech stack">
+                            <li>Java</li>
+                            <li>TensorFlow Lite</li>
+                            <li>Android</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="link" href="https://github.com/fathur8790-thur/fruit-recognition" target="_blank" rel="noopener noreferrer">Code
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="card project reveal">
+                        <div class="project-top">
+                            <span class="project-index">03</span>
+                            <span class="project-kind">Web · PWA</span>
+                        </div>
+                        <h3 class="project-title">Kamus Web Dev</h3>
+                        <p class="project-desc">A dictionary of 362 web development terms across 19 categories, with 64 code examples, per-category quizzes and an interactive store playground you can click apart. No build step, installable as a PWA, tested with Playwright.</p>
+                        <ul class="badges" aria-label="Tech stack">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>PWA</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="link" href="https://github.com/fathur8790-thur/kamus-web-dev" target="_blank" rel="noopener noreferrer">Code
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="card project reveal">
+                        <div class="project-top">
+                            <span class="project-index">04</span>
+                            <span class="project-kind">Web · Client</span>
+                        </div>
+                        <h3 class="project-title">Faaz Wisata</h3>
+                        <p class="project-desc">Tour and travel site rebuilt from scratch on the Next.js App Router: 12 Indonesian destinations with search and region filters, 8 package categories, a photo lightbox and a trip planner wired straight to WhatsApp.</p>
+                        <ul class="badges" aria-label="Tech stack">
+                            <li>Next.js</li>
+                            <li>TypeScript</li>
+                            <li>Tailwind CSS</li>
+                            <li>Vercel</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="link" href="https://github.com/fathur8790-thur/website-faaaz" target="_blank" rel="noopener noreferrer">Code
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                            </a>
+                        </div>
+                    </article>
+                </div>
             </div>
         </section>
 
-        <section id="certifications" class="container">
-            <h2>Certifications</h2>
-            <ul>
-                <li>Basic Level of Management Skills Training (LKMM-TD PENS 2023)</li>
-                <li>Bank Indonesia Scholarship Awardee (2024)</li>
-                <li>Leadership Training — Sekolah Kepemimpinan BEM PENS (2024)</li>
-            </ul>
+        <!-- ============ Stack ============ -->
+        <section class="section" id="stack">
+            <div class="wrap">
+                <header class="section-head">
+                    <p class="eyebrow">02 — Stack</p>
+                    <h2 class="section-title">What I work with</h2>
+                    <p class="section-lede">The tools behind the projects above, plus the hardware I reach for.</p>
+                </header>
+
+                <div class="stack-grid reveal">
+                    <div class="stack-group">
+                        <h3 class="stack-title">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 6l-5 6 5 6M16 6l5 6-5 6"/></svg>
+                            Languages
+                        </h3>
+                        <ul class="chips">
+                            <li>Python</li>
+                            <li>C / C++</li>
+                            <li>Java</li>
+                            <li>TypeScript</li>
+                            <li>JavaScript</li>
+                            <li>HTML / CSS</li>
+                        </ul>
+                    </div>
+
+                    <div class="stack-group">
+                        <h3 class="stack-title">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 18v2"/></svg>
+                            Web
+                        </h3>
+                        <ul class="chips">
+                            <li>React 19</li>
+                            <li>Next.js</li>
+                            <li>Tailwind CSS</li>
+                            <li>Firebase</li>
+                            <li>REST APIs</li>
+                            <li>PWA</li>
+                        </ul>
+                    </div>
+
+                    <div class="stack-group">
+                        <h3 class="stack-title">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>
+                            Hardware &amp; IoT
+                        </h3>
+                        <ul class="chips">
+                            <li>ESP32</li>
+                            <li>Arduino IDE</li>
+                            <li>Sensors</li>
+                            <li>Relay control</li>
+                            <li>TensorFlow Lite</li>
+                        </ul>
+                    </div>
+
+                    <div class="stack-group">
+                        <h3 class="stack-title">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v18M3 12h18" opacity="0"/><circle cx="12" cy="12" r="3"/><path d="M12 2a10 10 0 0 1 10 10"/></svg>
+                            Tools
+                        </h3>
+                        <ul class="chips">
+                            <li>Git</li>
+                            <li>GitHub</li>
+                            <li>VS Code</li>
+                            <li>Playwright</li>
+                            <li>Prettier</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ Experience ============ -->
+        <section class="section" id="experience">
+            <div class="wrap">
+                <header class="section-head">
+                    <p class="eyebrow">03 — Experience</p>
+                    <h2 class="section-title">Where I have led</h2>
+                    <p class="section-lede">Student organizations, mostly on the media and leadership side.</p>
+                </header>
+
+                <ol class="timeline">
+                    <li class="timeline-item reveal">
+                        <div class="timeline-meta">
+                            <span class="timeline-period">2024 — 2025</span>
+                            <span class="timeline-org">HMCE, PENS</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h3 class="timeline-role">Chairman</h3>
+                            <p>Elected chairman of the Computer Engineering Student Association. Ran the department's programs, represented students to the faculty, and set the year's agenda.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item reveal">
+                        <div class="timeline-meta">
+                            <span class="timeline-period">2024</span>
+                            <span class="timeline-org">Technogear PENS</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h3 class="timeline-role">Steering Committee</h3>
+                            <p>Represented HMCE on the steering committee for the mass orientation and training of new PENS students, planning the event structure and logistics.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item reveal">
+                        <div class="timeline-meta">
+                            <span class="timeline-period">2024</span>
+                            <span class="timeline-org">GenBI PENS</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h3 class="timeline-role">Coordinator, Media &amp; Information</h3>
+                            <p>Led the media and information division of the Bank Indonesia scholarship awardee team: publications, event documentation and content.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item reveal">
+                        <div class="timeline-meta">
+                            <span class="timeline-period">2023 — 2024</span>
+                            <span class="timeline-org">HMCE, PENS</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h3 class="timeline-role">Staff, Media &amp; Information</h3>
+                            <p>Handled internal and external communication, publication and documentation for the association.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item reveal">
+                        <div class="timeline-meta">
+                            <span class="timeline-period">2023 — 2024</span>
+                            <span class="timeline-org">LKMM Pra-TD &amp; TD PENS</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h3 class="timeline-role">Committee</h3>
+                            <p>Part of the committee for PENS leadership training, contributing to event management and documentation.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ============ Certifications ============ -->
+        <section class="section" id="certifications">
+            <div class="wrap">
+                <header class="section-head">
+                    <p class="eyebrow">04 — Certifications</p>
+                    <h2 class="section-title">Training and awards</h2>
+                </header>
+
+                <ul class="cert-grid">
+                    <li class="card cert reveal">
+                        <span class="cert-year">2024</span>
+                        <h3 class="cert-title">Bank Indonesia Scholarship</h3>
+                        <p class="cert-issuer">Awardee, GenBI</p>
+                    </li>
+                    <li class="card cert reveal">
+                        <span class="cert-year">2024</span>
+                        <h3 class="cert-title">Sekolah Kepemimpinan</h3>
+                        <p class="cert-issuer">Leadership training, BEM PENS</p>
+                    </li>
+                    <li class="card cert reveal">
+                        <span class="cert-year">2023</span>
+                        <h3 class="cert-title">LKMM-TD</h3>
+                        <p class="cert-issuer">Basic management skills training, PENS</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ============ Contact ============ -->
+        <section class="section contact" id="contact">
+            <div class="wrap contact-inner">
+                <p class="eyebrow">05 — Contact</p>
+                <h2 class="section-title contact-title">Let's build something</h2>
+                <p class="contact-lede">Open to internships, freelance builds and IoT projects. Email is the fastest way to reach me.</p>
+
+                <a class="btn btn--primary btn--lg" href="mailto:fathurfirdaus32@gmail.com">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                    fathurfirdaus32@gmail.com
+                </a>
+
+                <ul class="contact-links">
+                    <li>
+                        <a class="link" href="https://github.com/fathur8790-thur" target="_blank" rel="noopener noreferrer">
+                            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-1.04-.01-1.89-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.5-1.11-1.5-.91-.63.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05a9.3 9.3 0 0 1 2.5-.34c.85 0 1.71.12 2.5.34 1.9-1.32 2.74-1.05 2.74-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+                            github.com/fathur8790-thur
+                        </a>
+                    </li>
+                    <li>
+                        <a class="link" href="https://www.linkedin.com/in/fathurrahman-firdaus-2a97092a7/" target="_blank" rel="noopener noreferrer">
+                            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.98 3.5A2.5 2.5 0 1 0 5 8.5a2.5 2.5 0 0 0-.02-5ZM3 9h4v12H3zM9 9h3.8v1.7h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.5 4.77 5.76V21h-4v-5.6c0-1.34-.02-3.06-1.9-3.06-1.9 0-2.19 1.45-2.19 2.96V21H9z"/></svg>
+                            linkedin.com/in/fathurrahman-firdaus
+                        </a>
+                    </li>
+                </ul>
+            </div>
         </section>
     </main>
 
-    <footer id="contact">
-        <div class="footer-inner">
-            <h2>Contact</h2>
-            <div class="footer-links">
-                <a href="mailto:fathurfirdaus32@gmail.com">fathurfirdaus32@gmail.com</a>
-                <a href="https://www.linkedin.com/in/fathurrahman-firdaus-2a97092a7/"
-                   target="_blank" rel="noopener noreferrer">linkedin.com/in/fathurrahman-firdaus-2a97092a7</a>
-            </div>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <p class="footer-name">Fathurrahman Firdaus — <span class="footer-muted">Computer Engineering, PENS Surabaya</span></p>
+            <p class="footer-meta">
+                <span class="footer-muted">&copy; <span data-year>2026</span></span>
+                <span class="footer-sep" aria-hidden="true">/</span>
+                <a class="link link--quiet" href="#top">Back to top</a>
+            </p>
         </div>
     </footer>
+
+    <script src="main.js" defer></script>
 </body>
 </html>

@@ -1,49 +1,76 @@
 # web-pribadi
 
-Personal portfolio site of **Fathurrahman Firdaus** — Computer Engineering student at
+Personal portfolio of **Fathurrahman Firdaus** — Computer Engineering student at
 Politeknik Elektronika Negeri Surabaya (PENS).
 
-Plain HTML + CSS. No build step, no dependencies.
+Static site: plain HTML, CSS and a small amount of vanilla JS. No build step, no
+dependencies, no framework.
+
+**Live:** https://fathur8790-thur.github.io/web-pribadi/
 
 ## Struktur
 
 ```
-index.html      halaman utama
-style.css       semua styling
-favicon.svg     ikon tab browser
-assets/         gambar (lihat di bawah)
+index.html    halaman
+style.css     seluruh styling (token di :root)
+main.js       menu mobile, reveal animasi, active nav (opsional / progressive)
+favicon.svg   ikon tab
+DESIGN.md     token warna, tipografi, komponen, kontrak motion
+assets/       gambar opsional (saat ini tidak dipakai halaman)
 ```
 
-## Melihat hasilnya
-
-Buka `index.html` langsung di browser, atau jalankan server lokal:
+## Menjalankan
 
 ```powershell
-python -m http.server 8000
+python -m http.server 8000   # atau: npx serve .
 # lalu buka http://localhost:8000
 ```
 
-## Gambar yang perlu ditambahkan
+Membuka `index.html` langsung juga bisa, hanya animasi reveal yang butuh server
+tidak berbeda — semua berjalan lewat `file://`.
 
-Halaman sudah merujuk ke tiga file berikut, tetapi **belum ada di repo**. Tanpa file
-ini halaman tetap tampil rapi (ada placeholder gradien + inisial "FF"), hanya
-fotonya yang kosong. Salin file asli ke folder `assets/` dengan nama persis:
+## Isi halaman
 
-| File tujuan             | Berasal dari (nama lama)           | Saran ukuran            |
-| ----------------------- | ---------------------------------- | ----------------------- |
-| `assets/cover.png`      | `2024 JUNI.png`                    | 1600 × 420 px (banner)  |
-| `assets/profile.png`    | `new.png`                          | persegi, min. 400 × 400 |
-| `assets/logo-pens.png`  | `Copy of Copy of _Logo_PENS.png`   | transparan, ± 128 × 128 |
+- **Hero** — nama, ringkasan, terminal dengan info singkat, 3 angka kunci.
+- **Projects** — 4 proyek nyata dengan link repo/live:
+  - Solar Energy Management Dashboard → React 19, TypeScript, Firebase, ESP32
+  - FruitSnap → Java, TensorFlow Lite, Android
+  - Kamus Web Dev → HTML/CSS/JS, PWA, Playwright
+  - Faaz Wisata → Next.js, TypeScript, Tailwind CSS, Vercel
+- **Stack** — bahasa, web, hardware/IoT, tools.
+- **Experience** — 5 peran organisasi.
+- **Certifications** — 3 pelatihan/beasiswa.
+- **Contact** — email, GitHub, LinkedIn.
 
-Nama file sengaja dibuat tanpa spasi supaya aman saat di-deploy. Kalau memakai
-format lain (mis. `.jpg`), sesuaikan juga `src` di `index.html`.
+Teks proyek diambil dari README masing-masing repo. Kalau ada yang perlu diubah,
+sunting langsung `index.html`; tidak ada data terpisah.
 
-## Deploy ke GitHub Pages
+## Gambar
 
-Repo: `https://github.com/fathur8790-thur/web-pribadi`
+Halaman ini sengaja tidak bergantung pada file gambar — visualnya dibangun dari
+tipografi, border, dan inline SVG, jadi tidak ada gambar rusak. Folder `assets/`
+disediakan kalau nanti mau menambah foto profil, misalnya:
 
-1. Commit dan push semua file, **termasuk isi `assets/`**.
-2. Buka **Settings → Pages**, pilih *Deploy from a branch* → branch `main`, folder `/ (root)`.
-3. Situs tersedia di `https://fathur8790-thur.github.io/web-pribadi/`.
+| File | Ukuran saran |
+| --- | --- |
+| `assets/profile.png` | persegi, min. 400 × 400 |
 
-File utama sudah bernama `index.html`, jadi root halaman langsung terbuka.
+Tambahkan `<img>` di hero bila ingin memakainya.
+
+## Deploy
+
+```powershell
+git add .
+git commit -m "..."
+git push
+```
+
+GitHub Pages sudah aktif: **Settings → Pages** → branch `main`, folder `/ (root)`.
+Setiap push ke `main` memicu rebuild otomatis (±30 detik).
+
+## Aksesibilitas
+
+- Skip link, focus ring 2px cyan, target sentuh minimal 44px.
+- Kontras teks lolos WCAG AA (lihat `DESIGN.md`).
+- `prefers-reduced-motion` mematikan seluruh animasi.
+- Tanpa JavaScript halaman tetap utuh (reveal hanya aktif bila ada `.js`).
